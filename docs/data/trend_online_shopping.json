@@ -77,10 +77,14 @@
   },
   {
     "period": "2026-08",
-    "value_million_krw": 1190669
+    "value_million_krw": 1190472
   },
   {
     "period": "2026-09",
-    "value_million_krw": 1287924
+    "value_million_krw": 1282030
+  },
+  {
+    "period": "2026-10",
+    "value_million_krw": 1241897
   }
 ]
