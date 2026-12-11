@@ -1,52 +1,57 @@
 [
   {
     "period": "2026-01",
-    "export_usd": 840427912,
-    "import_usd": 89834643
+    "export_usd": 840424460,
+    "import_usd": 89834631
   },
   {
     "period": "2026-02",
-    "export_usd": 750396185,
+    "export_usd": 750366870,
     "import_usd": 67483147
   },
   {
     "period": "2026-03",
-    "export_usd": 968377413,
+    "export_usd": 968218563,
     "import_usd": 90977799
   },
   {
     "period": "2026-04",
-    "export_usd": 1094662987,
+    "export_usd": 1094667998,
     "import_usd": 83248285
   },
   {
     "period": "2026-05",
-    "export_usd": 979094082,
+    "export_usd": 979053297,
     "import_usd": 77955809
   },
   {
     "period": "2026-06",
-    "export_usd": 1089671628,
+    "export_usd": 1089413973,
     "import_usd": 87015647
   },
   {
     "period": "2026-07",
-    "export_usd": 1093961353,
+    "export_usd": 1093772577,
     "import_usd": 84222420
   },
   {
     "period": "2026-08",
-    "export_usd": 978370324,
+    "export_usd": 978378753,
     "import_usd": 80710364
   },
   {
     "period": "2026-09",
-    "export_usd": 1212562677,
-    "import_usd": 84371393
+    "export_usd": 1212855446,
+    "import_usd": 84371486
   },
   {
     "period": "2026-10",
-    "export_usd": 1154893360,
-    "import_usd": 100037317
+    "export_usd": 1149384967,
+    "import_usd": 100013908
+  },
+  {
+    "period": "2026-11",
+    "export_usd": 1169418993,
+    "import_usd": 95306281
   }
 ]
